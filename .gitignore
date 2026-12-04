@@ -1,0 +1,27 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE metadata (descriptors are tracked deliberately; only local settings are ignored)
+.settings/
+*.launch
+.metadata/
+
+# Local / OS
+.env
+*.local
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini
