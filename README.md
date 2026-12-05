@@ -83,4 +83,6 @@ the descriptor filenames were restored during staging.
 
 ## Licence
 
-No licence was present in the archive. A licence must be chosen before publication.
+No licence has been granted. This repository is published for viewing and reference
+only; no permission is granted to reuse, modify or redistribute its contents. All
+rights remain with the author.
